@@ -139,6 +139,6 @@ Planned improvements include:
 
 ---
 
-## 💡 Our Vision
+## Our Vision
 
 ShopSmart aims to empower students and budget-conscious shoppers to make smarter, healthier grocery decisions — without sacrificing affordability.
