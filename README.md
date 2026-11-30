@@ -1,12 +1,12 @@
 # ShopSmart
 
-## 🥗 Inspiration
+## Inspiration
 
 As college students in Madison, we are on a tight budget due to high costs of living while still wanting to prioritize eating healthy. We wanted to maximize our nutrition while minimizing grocery costs, so we built an app that helps users see what’s in their food, compare prices with similar products, and plan meals around what they can actually afford.
 
 ---
 
-## 🛒 What It Does
+## What It Does
 
 ShopSmart pulls live grocery prices from stores in your area such as **Kroger** and **Metro Market**.
 
@@ -20,7 +20,7 @@ Based on the items in the cart, the model:
 - Details the cost of each meal  
 - Calculates macronutrient breakdowns  
 
-### 📦 Barcode Scanning
+### Barcode Scanning
 
 The app can scan barcodes so users can:
 - View complete nutritional information  
@@ -30,7 +30,7 @@ Barcode normalization ensures that **UPC-A, EAN-13, and similar formats** all re
 
 ---
 
-## ⚙️ How We Built It
+## How We Built It
 
 **Frontend:** React Native (Expo)  
 **Backend:** FastAPI  
@@ -48,7 +48,7 @@ The backend handles:
 
 ---
 
-### 🔌 APIs & Data Sources
+### APIs & Data Sources
 
 - **Kroger API** – Live grocery pricing  
 - **USDA API** – Nutrition and macronutrient data  
@@ -59,7 +59,7 @@ We fuse pricing and nutrition data by search term so each product contains both 
 
 ---
 
-### 🧠 Optimization Logic
+### Optimization Logic
 
 - Items are scored by **nutrition per dollar**
 - A **greedy budget-fill algorithm** selects high-value items within a budget
@@ -80,14 +80,14 @@ The mobile client interacts with a single clean backend pipeline.
 
 ---
 
-## 🚧 Challenges We Ran Into
+## Challenges We Ran Into
 
 - Combining features from apps like MyFitnessPal and Instacart into one unified system  
 - Ensuring reliability across multiple APIs  
 - Grounding LLM-generated meal plans to actual cart contents  
 - Structuring a multi-service architecture with many moving components  
 
-### 💡 Solutions
+### Solutions
 
 - Implemented token and price caching to prevent rate-limit failures  
 - Constrained the LLM with:
@@ -97,7 +97,7 @@ The mobile client interacts with a single clean backend pipeline.
 
 ---
 
-## 🏆 Accomplishments We’re Proud Of
+## Accomplishments We’re Proud Of
 
 - Successfully integrated:
   - Kroger  
@@ -112,7 +112,7 @@ Instead of simply listing the cheapest items, ShopSmart intelligently compares n
 
 ---
 
-## 📚 What We Learned
+## What We Learned
 
 - Effective collaboration using Git  
 - Importance of communication and shared architectural planning  
@@ -122,20 +122,20 @@ Instead of simply listing the cheapest items, ShopSmart intelligently compares n
 
 ---
 
-## 🚀 What’s Next for ShopSmart
+## What’s Next for ShopSmart
 
 Planned improvements include:
 
-- 🥕 Adding support for nearby farmers markets to promote local businesses  
-- 🚚 Integrating delivery platforms like DoorDash or Uber Eats  
-- 👥 Adding social features:
+- Adding support for nearby farmers markets to promote local businesses  
+- Integrating delivery platforms like DoorDash or Uber Eats  
+- Adding social features:
   - Friends  
   - Recipe sharing  
   - Nutrition goal posting  
   - Comments and reactions  
-- 🏪 Expanding beyond Kroger to include more Madison-area stores  
-- 🔄 Wiring the optimizer to live multi-store data  
-- 🥗 Adding dietary filters and advanced nutrition goals  
+- Expanding beyond Kroger to include more Madison-area stores  
+- Wiring the optimizer to live multi-store data  
+- Adding dietary filters and advanced nutrition goals  
 
 ---
 
